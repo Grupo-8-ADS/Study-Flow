@@ -29,8 +29,8 @@
     "release:mobile": "node scripts/release-mobile.mjs"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "^0.5.17",
-    "@electric-sql/pglite-socket": "^0.2.20",
+    "@electric-sql/pglite": "^0.6.1",
+    "@electric-sql/pglite-socket": "^0.3.1",
     "@faker-js/faker": "^10.6.0",
     "@playwright/test": "^1.65.1",
     "@stryker-mutator/core": "^10.1.1",
@@ -38,7 +38,7 @@
     "@testcontainers/postgresql": "^12.2.2",
     "@types/pg": "^8.23.1",
     "@types/supertest": "^7.2.1",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "msw": "^2.15.0",
     "pg": "^8.23.1",
     "supabase": "^2.122.1",
